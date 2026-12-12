@@ -1,0 +1,23 @@
+
+# Vivado generated files
+.Xil/
+.cache/
+.runs/
+.gen/
+.hw/
+ip_user_files/
+
+# Simulation generated files
+*.wdb
+*.vcd
+*.jou
+*.log
+
+# Generated FPGA files
+*.bit
+*.bin
+*.ltx
+
+# Operating system
+Thumbs.db
+.DS_Store
